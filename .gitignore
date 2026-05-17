@@ -1,0 +1,14 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python (in case anyone drops helper scripts here later)
+__pycache__/
+*.pyc
+.venv/
